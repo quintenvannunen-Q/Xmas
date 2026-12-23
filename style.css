@@ -1,0 +1,41 @@
+:root{color-scheme:light;--red:#a3172b;--deep:#6d0c1c;--snow:#fff;--ink:#2d0a12;--pine:#12402f;--gold:#f4c04e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--snow);color:var(--ink);font:17px/1.5 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Berkshire Swash",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+button,.file{font:700 17px "Nunito Sans",system-ui,sans-serif;min-height:48px;border-radius:999px;border:0;cursor:pointer}
+:focus-visible,.file:focus-within{outline:3px solid var(--pine);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{position:relative;overflow:hidden;background:linear-gradient(var(--deep),var(--red) 55%,#d4483f);text-align:center;color:#fff;padding:28px 16px 0}
+.hero h1{position:relative;font-size:clamp(34px,6vw,52px)}
+.land{position:absolute;inset:auto 0 0;width:100%;height:78%}
+#snow i{position:absolute;top:-12px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(30px,720px)}}
+.stage{position:relative;width:min(340px,100%);height:460px;margin:auto}
+.gift{position:absolute;left:50%;bottom:14px;width:250px;margin-left:-125px;overflow:visible}
+.front{z-index:3}.back{z-index:1}
+.lid{transform-box:fill-box;transform-origin:100% 100%;transition:transform .55s cubic-bezier(.3,1.5,.5,1)}
+.open .lid{transform:translate(52px,86px) rotate(24deg)}
+.book{position:absolute;z-index:2;left:50%;bottom:96px;width:200px;margin-left:-100px;aspect-ratio:5/7;border-radius:4px 9px 9px 4px;overflow:hidden;box-shadow:0 12px 30px #3d0510aa;opacity:0;transform:translateY(190px) scale(.6)}
+.open .book{opacity:1;transform:none;transition:transform .8s .3s cubic-bezier(.2,1.2,.4,1),opacity .15s .3s}
+.book svg,.book img,.slot svg,.slot img{display:block;width:100%;height:100%;object-fit:cover}
+.shake{animation:shake .5s}
+@keyframes shake{25%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}75%{transform:rotate(-3deg)}}
+
+.ctrl{text-align:center;padding:10px 16px 36px}
+#name{font-size:clamp(28px,5vw,40px);min-height:2.2em;display:grid;place-items:center}
+#go{background:var(--red);color:#fff;font-size:20px;padding:14px 34px;box-shadow:0 5px 0 var(--deep)}
+#go:hover{background:#b81d33}#go:active{transform:translateY(4px);box-shadow:0 1px 0 var(--deep)}
+#go:disabled{background:#f3dfe0;color:#6d3a42;box-shadow:none;cursor:default}
+#left{margin:14px 0 0}
+#again{background:none;color:var(--red);text-decoration:underline;padding:0 16px}
+
+.shelf{background:var(--red);color:#fff;padding:36px 16px 48px}
+.shelf h2{font-size:32px;text-align:center;margin-bottom:24px}
+#slots{list-style:none;margin:auto;padding:0;max-width:960px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.slot div{aspect-ratio:5/7;border-radius:4px 9px 9px 4px;overflow:hidden;box-shadow:0 8px 18px #3d051088}
+.slot p{margin:12px 0 0;font-weight:700;text-align:center;line-height:1.3}
+@media(max-width:620px){#slots{grid-template-columns:repeat(2,minmax(0,1fr));max-width:380px}}
+
+footer{background:var(--pine);color:#fff;padding:28px 16px;text-align:center}

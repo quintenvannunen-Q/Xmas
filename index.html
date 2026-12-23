@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Christmas book surprise</title>
+<meta name="claude:search" content="A Christmas page with four fantasy roleplaying books hidden in presents. Press the button and a gift box opens to show a random book with its cover and title; no book appears twice until everything is wrapped again. Red winter sky, snow and pine trees. Also a random book picker, gift draw or surprise unwrapping.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Nunito+Sans:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+
+<header class="hero">
+<svg class="land" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><g id="tree"><path d="M-7 0h14v-22h-14z" fill="#4a1a1c"/><path d="M0-190C-14-150-34-128-48-118q14 4 22 0C-36-88-54-68-70-58q18 4 30-2C-50-36-66-22-84-14Q0 6 84-14C66-22 50-36 40-60q12 6 30 2C54-68 36-88 26-118q8 4 22 0C34-128 14-150 0-190z" fill="#12402f"/><path d="M0-190C-14-150-34-128-48-118q14 4 22 0C-36-88-54-68-70-58q18 4 30-2C-50-36-66-22-84-14Q-50-6-20-5C-10-60-8-120 0-190z" fill="#1f6048"/><path d="M0-192c-7 20-14 34-23 45q12-3 20 2 10-7 24-1C12-158 6-172 0-192zM-26-118c-5 14-11 24-18 33q14-2 22 4 14-8 30-1 10-6 34-3c-8-9-12-20-16-33q-26 12-52 0z" fill="#fff"/></g></defs>
+<path d="M0 230Q200 120 420 210T860 180t340 40v240H0z" fill="#e58a7c"/>
+<g opacity=".55"><use href="#tree" transform="translate(330 240) scale(.55)"/><use href="#tree" transform="translate(410 235) scale(.42)"/><use href="#tree" transform="translate(800 225) scale(.5)"/><use href="#tree" transform="translate(880 220) scale(.62)"/></g>
+<path d="M0 300q260-90 560-20t640-30v210H0z" fill="#fbd9d2"/>
+<use href="#tree" transform="translate(110 345) scale(1.35)"/><use href="#tree" transform="translate(260 335) scale(.95)"/><use href="#tree" transform="translate(385 330) scale(.7)"/><use href="#tree" transform="translate(815 330) scale(.75)"/><use href="#tree" transform="translate(945 335) scale(1.05)"/><use href="#tree" transform="translate(1105 350) scale(1.45)"/>
+<path d="M0 360q300-60 620-20t580-10v130H0z" fill="#fff"/><ellipse cx="610" cy="444" rx="190" ry="12" fill="#f0c9c6"/>
+</svg>
+<div id="snow" aria-hidden="true"></div>
+<h1>Which book is under the tree?</h1>
+<div class="stage" id="stage">
+<svg class="gift back" viewBox="0 0 250 150" aria-hidden="true"><path d="M18 30h214v26H18z" fill="#082a1e"/></svg>
+<div class="book" id="book"></div>
+<svg class="gift front" viewBox="0 0 250 150" aria-hidden="true">
+<path d="M18 44h214v98q0 6-6 6H24q-6 0-6-6z" fill="#1b6a4d"/><path d="M168 44h64v98q0 6-6 6h-58z" fill="#12503a"/><path d="M106 44h38v104h-38z" fill="#f4c04e"/><path d="M130 44h14v104h-14z" fill="#d99a2b"/>
+<g class="lid"><path d="M125 6C98-44 48-40 60-12c7 16 38 20 65 18zM125 6c27-50 77-46 65-18-7 16-38 20-65 18z" fill="#f4c04e"/><path d="M118 2C100-22 76-28 74-14c0 10 24 16 44 16zM132 2c18-24 42-30 44-16 0 10-24 16-44 16z" fill="#b87718"/><rect x="8" y="6" width="234" height="40" rx="6" fill="#23805d"/><path d="M168 6h68q6 0 6 6v28q0 6-6 6h-68z" fill="#176047"/><path d="M106 6h38v40h-38z" fill="#f4c04e"/><path d="M130 6h14v40h-14z" fill="#d99a2b"/><rect x="112" y="-8" width="26" height="22" rx="8" fill="#ffd982"/></g></svg>
+</div>
+</header>
+
+<main>
+<section class="ctrl">
+<h2 id="name" aria-live="polite">Four books are wrapped and waiting</h2>
+<button id="go">Show me a book</button>
+<p id="left"></p>
+<button id="again" hidden>Wrap them all again</button>
+</section>
+
+<section class="shelf"><h2>Unwrapped so far</h2><ol id="slots"></ol></section>
+</main>
+
+<footer>Merry Christmas and happy adventuring!</footer>
+
+<script src="script.js"></script></body></html>
