@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Christmas book surprise</title>
-<meta name="claude:search" content="A Christmas page with four fantasy roleplaying books hidden in presents. Press the button and a gift box opens to show a random book with its cover and title; no book appears twice until everything is wrapped again. Red winter sky, snow and pine trees. Also a random book picker, gift draw or surprise unwrapping.">
+<title>Christmas present surprise</title>
+<meta name="claude:search" content="A Christmas page with wrapped fantasy roleplaying presents. Press the button and a gift box opens to show a random present with its picture and title; none appears twice until everything is wrapped again. Red winter sky, snow and pine trees. Also a random gift picker, gift draw or surprise unwrapping.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Nunito+Sans:wght@400;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head><body>
@@ -17,7 +17,7 @@
 <path d="M0 360q300-60 620-20t580-10v130H0z" fill="#fff"/><ellipse cx="610" cy="444" rx="190" ry="12" fill="#f0c9c6"/>
 </svg>
 <div id="snow" aria-hidden="true"></div>
-<h1>Which book is under the tree?</h1>
+<h1>What is under the tree?</h1>
 <div class="stage" id="stage">
 <svg class="gift back" viewBox="0 0 250 150" aria-hidden="true"><path d="M18 30h214v26H18z" fill="#082a1e"/></svg>
 <div class="book" id="book"></div>
@@ -29,13 +29,13 @@
 
 <main>
 <section class="ctrl">
-<h2 id="name" aria-live="polite">Four books are wrapped and waiting</h2>
-<button id="go">Show me a book</button>
+<h2 id="name" aria-live="polite">Your presents are wrapped and waiting</h2>
+<button id="go">Open a present</button>
 <p id="left"></p>
 <button id="again" hidden>Wrap them all again</button>
 </section>
 
-<section class="shelf"><h2>Unwrapped so far</h2><ol id="slots"></ol></section>
+<section class="shelf" id="shelf" hidden><h2>Unwrapped so far</h2><ol id="slots"></ol></section>
 </main>
 
 <footer>Merry Christmas and happy adventuring!</footer>
